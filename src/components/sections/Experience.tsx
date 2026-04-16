@@ -14,8 +14,7 @@ const experiences = [
       'Processed and verified 1,000+ annual credit rating updates from Moody’s, S&P, Fitch, and DBRS Morningstar, ensuring issuer- and instrument-level consistency for credit risk assessment',
       'Developed 50+ automated validation rules in Excel and Power BI, cutting manual review time by ~30% and improving early detection of pricing anomalies',
       'Documented 75+ fixed income data fields and controls, reducing onboarding time for new analysts by ~40% and strengthening audit readiness'
-    ],
-    metrics: ['500+', '15%', '100%']
+    ]
   }
 ];
 
@@ -40,14 +39,14 @@ const Experience = () => {
 
         <ScrollStack
           useWindowScroll={true}
-          itemDistance={20}
-          itemStackDistance={15}
-          stackPosition="25%"
-          scaleEndPosition="15%"
-          baseScale={0.9}
-          itemScale={0.02}
-          rotationAmount={2}
-          blurAmount={0.5}
+          itemDistance={40}
+          itemStackDistance={10}
+          stackPosition="35%"
+          scaleEndPosition="25%"
+          baseScale={0.96}
+          itemScale={0.01}
+          rotationAmount={0}
+          blurAmount={0}
           className="max-w-4xl mx-auto"
         >
           {experiences.map((exp, index) => (
@@ -76,21 +75,8 @@ const Experience = () => {
                     </div>
                   </div>
 
-                  {/* Metrics */}
-                  <div className="flex flex-wrap gap-3 mb-6">
-                    {exp.metrics.map((metric, idx) => (
-                      <div 
-                        key={idx}
-                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary/10 border border-primary/30"
-                      >
-                        <TrendingUp className="w-3.5 h-3.5 text-primary" />
-                        <span className="text-sm font-display font-semibold text-primary">{metric}</span>
-                      </div>
-                    ))}
-                  </div>
-
                   {/* Highlights */}
-                  <ul className="space-y-3 flex-grow">
+                  <ul className="space-y-3 flex-grow mt-2">
                     {exp.highlights.map((highlight, idx) => (
                       <li key={idx} className="flex gap-3 text-muted-foreground font-body text-sm sm:text-base">
                         <span className="text-primary mt-1.5 shrink-0">▹</span>
