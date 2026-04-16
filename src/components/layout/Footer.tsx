@@ -16,7 +16,7 @@ const Footer = () => {
 
           <div className="flex items-center gap-4">
             <a 
-              href="https://www.linkedin.com/in/your-linkedin-handle" 
+              href="https://www.linkedin.com/in/atukala-vijay" 
               target="_blank" 
               rel="noopener noreferrer"
               className="p-2 rounded-full text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"

@@ -37,7 +37,7 @@ const Projects = () => {
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="flex justify-center">
           {projects.map((project, index) => (
             <motion.div
               key={index}
@@ -45,9 +45,9 @@ const Projects = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.6, delay: index * 0.15 }}
-              className="group"
+              className="group w-full max-w-3xl"
             >
-              <div className="glass-card rounded-2xl p-6 h-full hover-lift flex flex-col relative overflow-hidden">
+              <div className="glass-card rounded-2xl p-6 sm:p-8 h-full hover-lift flex flex-col relative overflow-hidden">
                 {/* Top glow on hover */}
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 

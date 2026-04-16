@@ -49,7 +49,7 @@ const Contact = () => {
               </a>
 
               <a 
-                href="https://www.linkedin.com/in/your-linkedin-handle"
+                href="https://www.linkedin.com/in/atukala-vijay"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group p-4 rounded-xl bg-secondary hover:bg-primary/10 transition-all duration-300"
@@ -61,7 +61,7 @@ const Contact = () => {
                   <div>
                     <p className="text-xs text-muted-foreground mb-1 font-body">LinkedIn</p>
                     <p className="text-sm font-medium text-foreground font-display flex items-center gap-1">
-                      /your-linkedin-handle
+                      /atukala-vijay
                       <ArrowUpRight className="w-3 h-3 text-primary" />
                     </p>
                   </div>
@@ -104,7 +104,7 @@ const Contact = () => {
                 </a>
               </GradientButton>
               <GradientButton variant="variant" asChild>
-                <a href="https://www.linkedin.com/in/your-linkedin-handle" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.linkedin.com/in/atukala-vijay" target="_blank" rel="noopener noreferrer">
                   <Linkedin className="w-4 h-4 mr-2" />
                   Connect on LinkedIn
                 </a>

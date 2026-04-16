@@ -144,7 +144,7 @@ const Hero = () => {
               className="flex gap-4"
             >
               <a 
-                href="https://www.linkedin.com/in/your-linkedin-handle" 
+                href="https://www.linkedin.com/in/atukala-vijay" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="p-3 rounded-full bg-secondary hover:bg-primary/20 hover:shadow-glow transition-all duration-300 group"
